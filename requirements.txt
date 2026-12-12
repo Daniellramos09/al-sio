@@ -1,0 +1,7 @@
+requests>=2.31
+pandas>=2.1
+numpy>=1.26
+# Necessário no Windows para o fuso America/Sao_Paulo
+tzdata>=2024.1
+# Testes
+pytest>=8.0

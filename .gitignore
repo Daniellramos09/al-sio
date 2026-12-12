@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados brutos baixados (grandes e reproduzíveis). Os tratados em data/clean ficam no Git.
+data/raw/*
+!data/raw/.gitkeep
+
+# Node
+node_modules/
+web/dist/
+
+# Segredos e configurações locais
+.env
+.env.*
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
